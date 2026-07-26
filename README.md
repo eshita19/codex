@@ -30,5 +30,24 @@
 - Each skill md at the top has a metadata which describes what that skill does. This includes name and description.
 - Skills help in reducing the Codex's context window(Memory) overload. Stable guides, templates, and domain logic live inside modular skill bundles rather than permanent system files like AGENTS.md, preventing repetitive token waste.
 
+  #### SKills template
+  ---
+name: your-skill-name
+description: Clear trigger explanation telling Codex when to activate this skill.
+---
+
+# Role
+Define the persona or operational mode Codex should adopt.
+
+# Task
+Provide the concrete, measurable objective and step-by-step instructions.
+
+# Constraints
+List strict boundaries, rules, or things the agent must avoid doing.
+
+# Output Format
+Specify exact expected outputs, templates, or file structures.
+
+
 
 
